@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GPS Camera Pro</title>
+  <style>
+    :root {
+      --bg: #071326;
+      --surface: #0e1e38;
+      --border: #1e355c;
+      --text: #e8eef8;
+      --muted: #9eb3d1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(180deg, #050e1d 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 26px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; color: #ffffff; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0; }
+    h2 { margin: 28px 0 10px; font-size: 19px; color: #ffffff; }
+    p, li { color: var(--text); font-size: 15px; }
+    ul { padding-left: 20px; margin: 10px 0; }
+    li { margin-bottom: 8px; }
+    .highlight-box {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      font-size: 14.5px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 22px 18px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Privacy Policy</span>
+      <h1>GPS Camera Pro</h1>
+      <p class="meta">Effective Date: December 2, 2026 &bull; Developer: ADIL</p>
+    </header>
+
+    <p>
+      This Privacy Policy explains how <strong>GPS Camera Pro</strong> handles your information.
+      We respect your privacy and designed the application to operate offline-first with your
+      data stored directly on your device.
+    </p>
+
+    <div class="highlight-box">
+      <strong>Summary:</strong> GPS Camera Pro does not require an account, does not collect or
+      sell personal data, contains no advertisements or analytics trackers, and never uploads
+      your photos, videos, or GPS coordinates to any developer server.
+    </div>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>All content created or managed inside GPS Camera Pro stays strictly on your device:</p>
+    <ul>
+      <li><strong>Photos, Videos &amp; Comparisons:</strong> Stamped photographs, Before &amp; After images, and recorded videos are saved to app storage and, when enabled by you, to your device's public Gallery (<code>Pictures/GPSCameraPro</code> and <code>Movies/GPSCameraPro</code>).</li>
+      <li><strong>Location Metadata:</strong> Latitude, longitude, accuracy, altitude, timestamps, and locally resolved street/city addresses are embedded into your captured media and local database records solely for your photo stamps, map pins, and reports.</li>
+      <li><strong>Batches, Reports &amp; Backups:</strong> Project batches, PDF/Excel (<code>.xlsx</code>) reports, ZIP archives, and JSON backups are generated locally and remain under your control.</li>
+      <li><strong>App Preferences:</strong> Camera resolution, flash/focus preferences, theme, and optional developer contact settings are stored locally via Android DataStore.</li>
+    </ul>
+
+    <h2>2. Permissions We Request &amp; Why</h2>
+    <ul>
+      <li><strong>Camera (<code>CAMERA</code>):</strong> Used only to display the live camera viewfinder and capture GPS-stamped photos, Before &amp; After photos, and videos.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only when recording videos with audio inside the camera screen.</li>
+      <li><strong>Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> Used to read real hardware GPS coordinates from your device for live coordinate display, photo/video stamping, and centering the map on your current position.</li>
+      <li><strong>Network &amp; Internet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used only when you actively search for cities or download offline map regions.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used to show download progress notifications while offline map regions are downloading in the background.</li>
+    </ul>
+
+    <h2>3. Network Requests &amp; Third-Party Map Services</h2>
+    <p>
+      GPS Camera Pro does not transmit your captured photos, videos, or personal identity over the
+      internet. Network requests occur only when you manually search locations or download offline
+      map areas, connecting directly to public mapping providers:
+    </p>
+    <ul>
+      <li><strong>EOX Sentinel-2 Cloudless:</strong> Satellite map tiles (CC BY 4.0) cached locally for offline map viewing and photo stamp map thumbnails.</li>
+      <li><strong>OpenStreetMap / Nominatim:</strong> Street map tiles and place search data (ODbL) used only when searching cities or downloading street map data.</li>
+    </ul>
+
+    <h2>4. Sharing &amp; Exporting</h2>
+    <p>
+      Photos, videos, ZIP archives, PDF/XLSX reports, and JSON backups are shared only when you
+      explicitly tap a Share or Export action and select a destination app using the Android Share
+      Sheet or system file picker.
+    </p>
+
+    <h2>5. Advertising, Analytics &amp; Accounts</h2>
+    <ul>
+      <li>No user registration or login is required.</li>
+      <li>No third-party advertising SDKs are included.</li>
+      <li>No behavioral analytics, crash-tracking profiles, or cross-app tracking SDKs are used.</li>
+    </ul>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      You have complete control over your data. You may delete individual photos, batches,
+      reports, or downloaded offline map regions directly inside the app at any time. Uninstalling
+      GPS Camera Pro removes all app-private databases, cached tiles, and internal files. Any files
+      you previously saved to your public Gallery or exported externally can be deleted through your
+      device's Gallery or Files app.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      GPS Camera Pro does not knowingly collect any personal information from children under 13
+      (or the applicable age in your jurisdiction), as the app collects no personal data on external
+      servers.
+    </p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app updates or legal
+      requirements. Any updates will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have questions or requests regarding this Privacy Policy, please contact the developer:</p>
+    <ul>
+      <li><strong>Developer:</strong> ADIL</li>
+      <li><strong>Email:</strong> <a href="mailto:AdilFtStar4006@gmail.com">AdilFtStar4006@gmail.com</a></li>
+    </ul>
+
+    <footer>&copy; 2026 ADIL. All rights reserved. GPS Camera Pro.</footer>
+  </main>
+</body>
+</html>
